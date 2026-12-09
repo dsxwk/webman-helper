@@ -108,7 +108,7 @@ class MakeModelCommand extends BaseCommand
      *
      * @return void
      */
-    protected function createModel($class, $namespace, $file, string $connection = null, bool $camel = false): void
+    protected function createModel($class, $namespace, $file, ?string $connection = null, bool $camel = false): void
     {
         $path = pathinfo($file, PATHINFO_DIRNAME);
         if (!is_dir($path)) {
